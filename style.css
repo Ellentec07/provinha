@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  height: 100vh;
+
+  background-image: url("https://preview.redd.it/my-one-piece-wallpaper-v0-3x8s189ioadx.jpg?width=1080&crop=smart&auto=webp&s=fcad0ea567fb397028ff7163d37fc8b74b394b89");
+  background-size: cover;
+  max-width: 1200px;
+  background-position: center center;
+  background-repeat: no-repeat;
+  justify-content: center;
+  display: flex;
+  align-items: center;
+}
+
+.container{
+      background-color: rgba(0, 0, 0, 0.822);
+      border-radius: 8px;
+      align-items: center;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 800px;
+      padding: auto;
+}
+ 
+.container h1{
+    color: gold;
+}
+
+.container select{
+align-items: center;
+flex-direction: column;
+background-color: rgb(39, 39, 39);
+color: #525151;
+width: 180px;
+}
+
+.container input {
+    align-items: center;
+flex-direction: column;
+background-color: rgb(39, 39, 39);
+color: #525151;
+}
+
+.container button{
+ background-color:  rgb(245, 205, 26);
+}  
+
+.container textarea{
+    background-color: rgb(39, 39, 39);
+color: #525151;
+}
+
+.container button{
+    width: 400px;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.container img{
+    border-radius: 8px;
+}
